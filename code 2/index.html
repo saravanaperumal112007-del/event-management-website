@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InnovateX 2026 | College Event</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-nav">
+        <div class="brand">InnovateX 2026</div>
+        <div class="nav-links">
+          <a href="#highlights">Highlights</a>
+          <a href="teacher-login.html">Teacher Login</a>
+          <a href="student-login.html">Student Login</a>
+          <a href="admin.html">Admin</a>
+        </div>
+      </nav>
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Campus Innovation Festival</p>
+          <h1>Where ideas turn into impact.</h1>
+          <p class="hero-text">
+            A vibrant college event featuring hackathons, leadership challenges,
+            and celebrations for students and faculty alike.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="student-login.html">Register Now</a>
+            <a class="btn btn-secondary" href="#highlights">Explore Event</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <h3>Upcoming Event</h3>
+          <ul id="event-summary"></ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="highlights">
+        <h2>Why Students Love InnovateX</h2>
+        <div class="cards">
+          <article class="card">
+            <h3>Live Competitions</h3>
+            <p>Pitch, code, debate, and create under one roof.</p>
+          </article>
+          <article class="card">
+            <h3>Certified Participation</h3>
+            <p>Students receive certificates for joining or winning.</p>
+          </article>
+          <article class="card">
+            <h3>Secure Access</h3>
+            <p>Teacher and student portals are protected by captcha and OTP.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section alt-section">
+        <div class="split-layout">
+          <div>
+            <p class="eyebrow">Announcements</p>
+            <h2>Latest updates from faculty</h2>
+            <ul id="announcement-list" class="bullet-list"></ul>
+          </div>
+          <div class="info-panel">
+            <h3>Competition Details</h3>
+            <p id="competition-details"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

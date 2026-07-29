@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard | InnovateX</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="student-dashboard">
+    <div class="auth-shell">
+      <div class="auth-card">
+        <h1>Student Dashboard</h1>
+        <p class="auth-note">Welcome <span id="student-name"></span> (<span id="student-id"></span>).</p>
+        <div class="dashboard-grid">
+          <div class="panel">
+            <h3>Event Participation</h3>
+            <p>Register for the event and collect your participation certificate.</p>
+            <button id="participate-btn">Participate</button>
+          </div>
+          <div class="panel">
+            <h3>Certificates</h3>
+            <p>Download your participation certificate instantly.</p>
+            <button id="certificate-btn" class="secondary">Download Certificate</button>
+          </div>
+        </div>
+        <div id="student-status" class="message"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

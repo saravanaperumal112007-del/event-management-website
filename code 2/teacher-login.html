@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teacher Login | InnovateX</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="teacher-login">
+    <div class="auth-shell">
+      <div class="auth-card">
+        <h1>Teacher Portal</h1>
+        <p class="auth-note">Secure login requires captcha validation and a one-time password.</p>
+        <form>
+          <input id="username" placeholder="Teacher username" required />
+          <input id="password" type="password" placeholder="Password" required />
+          <div class="captcha-box">
+            <span class="small">Captcha</span>
+            <strong id="captcha-box"></strong>
+          </div>
+          <input id="captcha-input" placeholder="Enter captcha" required />
+          <div id="otp-block" style="display:none;">
+            <input id="otp-input" placeholder="Enter 6-digit OTP" maxlength="6" />
+          </div>
+          <button type="submit">Login</button>
+        </form>
+        <div class="message"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

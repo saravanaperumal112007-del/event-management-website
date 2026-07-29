@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Login | InnovateX</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="student-login">
+    <div class="auth-shell">
+      <div class="auth-card">
+        <h1>Student Portal</h1>
+        <p class="auth-note">Register for the event, log in securely, and access your certificate options.</p>
+        <form id="student-reg-form">
+          <input id="student-name" placeholder="Full name" required />
+          <input id="student-email" type="email" placeholder="Email" required />
+          <input id="student-mobile" placeholder="Mobile number" required />
+          <input id="student-username" placeholder="Username" required />
+          <input id="student-password" type="password" placeholder="Password" required />
+          <div class="captcha-box">
+            <span class="small">Captcha</span>
+            <strong id="captcha-box"></strong>
+          </div>
+          <input id="captcha-input" placeholder="Enter captcha" required />
+          <button type="submit">Register</button>
+        </form>
+        <div id="student-message" class="message"></div>
+
+        <hr style="margin:26px 0; border-color:rgba(255,255,255,0.08);" />
+
+        <h2>Existing Student Login</h2>
+        <form>
+          <input id="username" placeholder="Student username" required />
+          <input id="password" type="password" placeholder="Password" required />
+          <div class="captcha-box">
+            <span class="small">Captcha</span>
+            <strong id="captcha-box"></strong>
+          </div>
+          <input id="captcha-input" placeholder="Enter captcha" required />
+          <div id="otp-block" style="display:none;">
+            <input id="otp-input" placeholder="Enter 6-digit OTP" maxlength="6" />
+          </div>
+          <button type="submit">Login</button>
+        </form>
+        <div class="message"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Portal | InnovateX</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="admin">
+    <div class="auth-shell">
+      <div class="auth-card">
+        <h1>Administrator Access</h1>
+        <p class="auth-note">Create teacher accounts, assign secure credentials, and manage event access.</p>
+        <form id="admin-login-form">
+          <input id="admin-username" placeholder="Admin username" required />
+          <input id="admin-password" type="password" placeholder="Admin password" required />
+          <button type="submit">Login</button>
+        </form>
+        <div id="admin-message" class="message"></div>
+
+        <div id="admin-dashboard" style="display:none; margin-top:24px;">
+          <h2>Create Teacher Accounts</h2>
+          <form id="create-teacher-form">
+            <input id="teacher-id" placeholder="Teacher ID (optional)" />
+            <input id="teacher-name" placeholder="Teacher full name" required />
+            <input id="teacher-email" type="email" placeholder="Teacher email" required />
+            <input id="teacher-username" placeholder="Teacher username" required />
+            <input id="teacher-password" type="password" placeholder="Teacher password (optional)" />
+            <button type="submit">Save Teacher Account</button>
+          </form>
+
+          <div class="table-card" style="margin-top:20px;">
+            <h3>Managed Accounts</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th><th>Name</th><th>Email</th><th>Username</th><th>Password</th><th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="teacher-list"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
